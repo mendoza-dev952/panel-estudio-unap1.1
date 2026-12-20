@@ -1,0 +1,8 @@
+# Secretos y entorno local (NUNCA subir a GitHub)
+.env
+.venv/
+__pycache__/
+*.pyc
+pdfs_index.json
+.DS_Store
+Thumbs.db
